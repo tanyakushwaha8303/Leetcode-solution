@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/tanyakushwaha8303/Leetcode-solution/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0455-assign-cookies](https://github.com/tanyakushwaha8303/Leetcode-solution/tree/master/0455-assign-cookies) |
 | [0463-island-perimeter](https://github.com/tanyakushwaha8303/Leetcode-solution/tree/master/0463-island-perimeter) |
+| [0493-reverse-pairs](https://github.com/tanyakushwaha8303/Leetcode-solution/tree/master/0493-reverse-pairs) |
 | [0506-relative-ranks](https://github.com/tanyakushwaha8303/Leetcode-solution/tree/master/0506-relative-ranks) |
 | [0523-continuous-subarray-sum](https://github.com/tanyakushwaha8303/Leetcode-solution/tree/master/0523-continuous-subarray-sum) |
 | [0526-beautiful-arrangement](https://github.com/tanyakushwaha8303/Leetcode-solution/tree/master/0526-beautiful-arrangement) |
@@ -180,6 +181,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0350-intersection-of-two-arrays-ii](https://github.com/tanyakushwaha8303/Leetcode-solution/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0436-find-right-interval](https://github.com/tanyakushwaha8303/Leetcode-solution/tree/master/0436-find-right-interval) |
 | [0441-arranging-coins](https://github.com/tanyakushwaha8303/Leetcode-solution/tree/master/0441-arranging-coins) |
+| [0493-reverse-pairs](https://github.com/tanyakushwaha8303/Leetcode-solution/tree/master/0493-reverse-pairs) |
 | [0713-subarray-product-less-than-k](https://github.com/tanyakushwaha8303/Leetcode-solution/tree/master/0713-subarray-product-less-than-k) |
 | [0888-fair-candy-swap](https://github.com/tanyakushwaha8303/Leetcode-solution/tree/master/0888-fair-candy-swap) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/tanyakushwaha8303/Leetcode-solution/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
@@ -250,6 +252,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Ordered Set
 |  |
 | ------- |
+| [0493-reverse-pairs](https://github.com/tanyakushwaha8303/Leetcode-solution/tree/master/0493-reverse-pairs) |
 | [2363-merge-similar-items](https://github.com/tanyakushwaha8303/Leetcode-solution/tree/master/2363-merge-similar-items) |
 | [4065-rearrange-array-by-removing-distinct-values](https://github.com/tanyakushwaha8303/Leetcode-solution/tree/master/4065-rearrange-array-by-removing-distinct-values) |
 ## Counting
@@ -470,6 +473,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/tanyakushwaha8303/Leetcode-solution/tree/master/0053-maximum-subarray) |
 | [0169-majority-element](https://github.com/tanyakushwaha8303/Leetcode-solution/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/tanyakushwaha8303/Leetcode-solution/tree/master/0215-kth-largest-element-in-an-array) |
+| [0493-reverse-pairs](https://github.com/tanyakushwaha8303/Leetcode-solution/tree/master/0493-reverse-pairs) |
 | [1985-find-the-kth-largest-integer-in-the-array](https://github.com/tanyakushwaha8303/Leetcode-solution/tree/master/1985-find-the-kth-largest-integer-in-the-array) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
@@ -616,8 +620,21 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/tanyakushwaha8303/Leetcode-solution/tree/master/0023-merge-k-sorted-lists) |
+| [0493-reverse-pairs](https://github.com/tanyakushwaha8303/Leetcode-solution/tree/master/0493-reverse-pairs) |
 ## Tournament Sort
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/tanyakushwaha8303/Leetcode-solution/tree/master/0023-merge-k-sorted-lists) |
+## Binary Indexed Tree
+|  |
+| ------- |
+| [0493-reverse-pairs](https://github.com/tanyakushwaha8303/Leetcode-solution/tree/master/0493-reverse-pairs) |
+## Segment Tree
+|  |
+| ------- |
+| [0493-reverse-pairs](https://github.com/tanyakushwaha8303/Leetcode-solution/tree/master/0493-reverse-pairs) |
+## Treap
+|  |
+| ------- |
+| [0493-reverse-pairs](https://github.com/tanyakushwaha8303/Leetcode-solution/tree/master/0493-reverse-pairs) |
 <!---LeetCode Topics End-->
