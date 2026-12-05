@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/tanyakushwaha8303/Leetcode-solution/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/tanyakushwaha8303/Leetcode-solution/tree/master/0088-merge-sorted-array) |
 | [0120-triangle](https://github.com/tanyakushwaha8303/Leetcode-solution/tree/master/0120-triangle) |
+| [0136-single-number](https://github.com/tanyakushwaha8303/Leetcode-solution/tree/master/0136-single-number) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/tanyakushwaha8303/Leetcode-solution/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/tanyakushwaha8303/Leetcode-solution/tree/master/0162-find-peak-element) |
 | [0169-majority-element](https://github.com/tanyakushwaha8303/Leetcode-solution/tree/master/0169-majority-element) |
@@ -356,6 +357,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0029-divide-two-integers](https://github.com/tanyakushwaha8303/Leetcode-solution/tree/master/0029-divide-two-integers) |
 | [0067-add-binary](https://github.com/tanyakushwaha8303/Leetcode-solution/tree/master/0067-add-binary) |
+| [0136-single-number](https://github.com/tanyakushwaha8303/Leetcode-solution/tree/master/0136-single-number) |
 | [0231-power-of-two](https://github.com/tanyakushwaha8303/Leetcode-solution/tree/master/0231-power-of-two) |
 | [0526-beautiful-arrangement](https://github.com/tanyakushwaha8303/Leetcode-solution/tree/master/0526-beautiful-arrangement) |
 | [0645-set-mismatch](https://github.com/tanyakushwaha8303/Leetcode-solution/tree/master/0645-set-mismatch) |
