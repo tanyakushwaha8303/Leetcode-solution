@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0054-spiral-matrix](https://github.com/tanyakushwaha8303/Leetcode-solution/tree/master/0054-spiral-matrix) |
 | [0073-set-matrix-zeroes](https://github.com/tanyakushwaha8303/Leetcode-solution/tree/master/0073-set-matrix-zeroes) |
 | [0075-sort-colors](https://github.com/tanyakushwaha8303/Leetcode-solution/tree/master/0075-sort-colors) |
+| [0078-subsets](https://github.com/tanyakushwaha8303/Leetcode-solution/tree/master/0078-subsets) |
 | [0088-merge-sorted-array](https://github.com/tanyakushwaha8303/Leetcode-solution/tree/master/0088-merge-sorted-array) |
 | [0120-triangle](https://github.com/tanyakushwaha8303/Leetcode-solution/tree/master/0120-triangle) |
 | [0136-single-number](https://github.com/tanyakushwaha8303/Leetcode-solution/tree/master/0136-single-number) |
@@ -358,6 +359,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0029-divide-two-integers](https://github.com/tanyakushwaha8303/Leetcode-solution/tree/master/0029-divide-two-integers) |
 | [0067-add-binary](https://github.com/tanyakushwaha8303/Leetcode-solution/tree/master/0067-add-binary) |
+| [0078-subsets](https://github.com/tanyakushwaha8303/Leetcode-solution/tree/master/0078-subsets) |
 | [0136-single-number](https://github.com/tanyakushwaha8303/Leetcode-solution/tree/master/0136-single-number) |
 | [0231-power-of-two](https://github.com/tanyakushwaha8303/Leetcode-solution/tree/master/0231-power-of-two) |
 | [0526-beautiful-arrangement](https://github.com/tanyakushwaha8303/Leetcode-solution/tree/master/0526-beautiful-arrangement) |
@@ -639,6 +641,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0046-permutations](https://github.com/tanyakushwaha8303/Leetcode-solution/tree/master/0046-permutations) |
+| [0078-subsets](https://github.com/tanyakushwaha8303/Leetcode-solution/tree/master/0078-subsets) |
 | [0526-beautiful-arrangement](https://github.com/tanyakushwaha8303/Leetcode-solution/tree/master/0526-beautiful-arrangement) |
 | [0784-letter-case-permutation](https://github.com/tanyakushwaha8303/Leetcode-solution/tree/master/0784-letter-case-permutation) |
 ## Bitmask
