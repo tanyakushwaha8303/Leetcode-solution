@@ -11,10 +11,11 @@ public:
     for(int x : nums){
         int count = freq[x];
 
-        if(count > n / 2){  
+         if(count > n / 2){  
             return x;        
         }
     }
         return -1;
+    
     }
 };
