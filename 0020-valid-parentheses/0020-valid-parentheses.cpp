@@ -1,24 +1,17 @@
 class Solution {
 public:
     bool isValid(string s) {
-                stack<char> str;
+        stack<char> st;
         for(int i=0;i<s.length();i++){
             char ch=s[i];
-
-            //if openening bracket,stack push
-            //if clase bracket,stacktop check and pop
-
             if(ch =='('  ||  ch =='{' ||  ch =='['){
-                str.push(ch);
+                st.push(ch);
             }
         else{
-             //for closing bracket
-            if(!str.empty()){
-                char top=str.top();
-                if((ch==')' && top=='(')||
-                    (ch=='}' && top=='{')||
-                    (ch==']' && top=='[')){
-                    str.pop();
+            if(!st.empty()){
+                char top=st.top();
+                if((ch==')' && top=='(')||(ch=='}' && top=='{')||(ch==']' && top=='[')){
+                    st.pop();
                 }
                 else{
                     return false;
@@ -30,7 +23,7 @@ public:
 
             }
         }
-        if(str.empty()){
+        if(st.empty()){
             return true;
         }
         else{
