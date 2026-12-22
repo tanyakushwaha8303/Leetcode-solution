@@ -147,6 +147,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0645-set-mismatch](https://github.com/tanyakushwaha8303/Leetcode-solution/tree/master/0645-set-mismatch) |
 | [0791-custom-sort-string](https://github.com/tanyakushwaha8303/Leetcode-solution/tree/master/0791-custom-sort-string) |
 | [0819-most-common-word](https://github.com/tanyakushwaha8303/Leetcode-solution/tree/master/0819-most-common-word) |
+| [0859-buddy-strings](https://github.com/tanyakushwaha8303/Leetcode-solution/tree/master/0859-buddy-strings) |
 | [0888-fair-candy-swap](https://github.com/tanyakushwaha8303/Leetcode-solution/tree/master/0888-fair-candy-swap) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/tanyakushwaha8303/Leetcode-solution/tree/master/0974-subarray-sums-divisible-by-k) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/tanyakushwaha8303/Leetcode-solution/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
@@ -484,6 +485,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0819-most-common-word](https://github.com/tanyakushwaha8303/Leetcode-solution/tree/master/0819-most-common-word) |
 | [0844-backspace-string-compare](https://github.com/tanyakushwaha8303/Leetcode-solution/tree/master/0844-backspace-string-compare) |
 | [0856-score-of-parentheses](https://github.com/tanyakushwaha8303/Leetcode-solution/tree/master/0856-score-of-parentheses) |
+| [0859-buddy-strings](https://github.com/tanyakushwaha8303/Leetcode-solution/tree/master/0859-buddy-strings) |
 | [1021-remove-outermost-parentheses](https://github.com/tanyakushwaha8303/Leetcode-solution/tree/master/1021-remove-outermost-parentheses) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/tanyakushwaha8303/Leetcode-solution/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/tanyakushwaha8303/Leetcode-solution/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
