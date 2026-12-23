@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0643-maximum-average-subarray-i](https://github.com/tanyakushwaha8303/Leetcode-solution/tree/master/0643-maximum-average-subarray-i) |
 | [0645-set-mismatch](https://github.com/tanyakushwaha8303/Leetcode-solution/tree/master/0645-set-mismatch) |
 | [0646-maximum-length-of-pair-chain](https://github.com/tanyakushwaha8303/Leetcode-solution/tree/master/0646-maximum-length-of-pair-chain) |
+| [0682-baseball-game](https://github.com/tanyakushwaha8303/Leetcode-solution/tree/master/0682-baseball-game) |
 | [0713-subarray-product-less-than-k](https://github.com/tanyakushwaha8303/Leetcode-solution/tree/master/0713-subarray-product-less-than-k) |
 | [0806-number-of-lines-to-write-string](https://github.com/tanyakushwaha8303/Leetcode-solution/tree/master/0806-number-of-lines-to-write-string) |
 | [0819-most-common-word](https://github.com/tanyakushwaha8303/Leetcode-solution/tree/master/0819-most-common-word) |
@@ -323,6 +324,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0054-spiral-matrix](https://github.com/tanyakushwaha8303/Leetcode-solution/tree/master/0054-spiral-matrix) |
 | [0067-add-binary](https://github.com/tanyakushwaha8303/Leetcode-solution/tree/master/0067-add-binary) |
+| [0682-baseball-game](https://github.com/tanyakushwaha8303/Leetcode-solution/tree/master/0682-baseball-game) |
 | [0844-backspace-string-compare](https://github.com/tanyakushwaha8303/Leetcode-solution/tree/master/0844-backspace-string-compare) |
 | [0946-validate-stack-sequences](https://github.com/tanyakushwaha8303/Leetcode-solution/tree/master/0946-validate-stack-sequences) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/tanyakushwaha8303/Leetcode-solution/tree/master/1700-number-of-students-unable-to-eat-lunch) |
@@ -386,6 +388,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0316-remove-duplicate-letters](https://github.com/tanyakushwaha8303/Leetcode-solution/tree/master/0316-remove-duplicate-letters) |
 | [0331-verify-preorder-serialization-of-a-binary-tree](https://github.com/tanyakushwaha8303/Leetcode-solution/tree/master/0331-verify-preorder-serialization-of-a-binary-tree) |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/tanyakushwaha8303/Leetcode-solution/tree/master/0581-shortest-unsorted-continuous-subarray) |
+| [0682-baseball-game](https://github.com/tanyakushwaha8303/Leetcode-solution/tree/master/0682-baseball-game) |
 | [0844-backspace-string-compare](https://github.com/tanyakushwaha8303/Leetcode-solution/tree/master/0844-backspace-string-compare) |
 | [0853-car-fleet](https://github.com/tanyakushwaha8303/Leetcode-solution/tree/master/0853-car-fleet) |
 | [0856-score-of-parentheses](https://github.com/tanyakushwaha8303/Leetcode-solution/tree/master/0856-score-of-parentheses) |
