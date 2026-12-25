@@ -760,4 +760,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/tanyakushwaha8303/Leetcode-solution/tree/master/1700-number-of-students-unable-to-eat-lunch) |
+## Database
+|  |
+| ------- |
+| [0175-combine-two-tables](https://github.com/tanyakushwaha8303/Leetcode-solution/tree/master/0175-combine-two-tables) |
 <!---LeetCode Topics End-->
